@@ -1,13 +1,15 @@
 <div align="center">
-  <a href="https://github.com/Hariharan1882/REACTCONNECTION">
-    <img src="https://raw.githubusercontent.com/Hariharan1882/Hariharan1882/main/assets/card-reactconnection.svg" width="82%" alt="ReactConnection — Full-Stack CRUD App" />
-  </a>
-</div>
 
-<p align="center">
-  <a href="https://hariharan1882.github.io"><b>← Back to Full Black &amp; Red Portfolio</b></a> &nbsp;•&nbsp;
-  <a href="https://github.com/Hariharan1882"><b>GitHub Profile</b></a>
-</p>
+# ReactConnection
+
+**Full-stack Employee Management CRUD web app integrating React 19, Axios & Bootstrap 5 with a REST API.**
+
+![React 19](https://img.shields.io/badge/React-19-0ea5e9?style=for-the-badge&logo=react&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-REST_Client-334155?style=for-the-badge&logo=axios&logoColor=38bdf8)
+![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5.3-1e293b?style=for-the-badge&logo=bootstrap&logoColor=38bdf8)
+![Status](https://img.shields.io/badge/Status-Full--Stack_CRUD-10b981?style=for-the-badge)
+
+</div>
 
 ---
 
@@ -52,16 +54,13 @@ REACTCONNECTION/
 ## Getting Started
 
 ```bash
-# 1. Clone the repository
 git clone https://github.com/Hariharan1882/REACTCONNECTION.git
 cd REACTCONNECTION/reactconnection
-
-# 2. Install dependencies
 npm install
-
-# 3. Run the frontend (ensure backend API runs on port 8080)
 npm start
 ```
+
+> Ensure your backend REST API is running at `http://localhost:8080/api/employee`.
 
 ---
 
